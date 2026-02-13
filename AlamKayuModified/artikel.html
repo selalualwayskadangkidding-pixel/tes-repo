@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Artikel - Alam Kayu</title>
+  <link rel="stylesheet" href="styles.css" />
+    <link rel="shortcut icon" href="logo/alamkayulogo.jpg" type="image/x-icon">
+
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Alam Kayu</a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Beranda</a></li>
+        <li><a href="tentang.html" class="nav-link">Tentang</a></li>
+        <li><a href="layanan.html" class="nav-link">Produk & Layanan</a></li>
+        <li><a href="artikel.html" class="nav-link active">Artikel</a></li>
+        <li><a href="kontak.html" class="nav-link">Kontak</a></li>
+        <li>
+          <button id="darkModeToggle" class="dark-mode-btn" aria-label="Toggle dark mode">
+            Dark Mode
+          </button>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="page-content">
+    <section class="keunggulan">
+      <div class="container article-hero">
+        <div class="service-meta">Artikel & Wawasan</div>
+        <h1 class="hero-title" style="font-size:2.3rem; margin:0;">Ide ruang hangat untuk rumah kayu lokal</h1>
+        <p class="hero-subtitle" style="margin:0;">Tips perawatan, inspirasi penataan, dan insight material untuk furniture yang awet dan fungsional.</p>
+        <div class="article-filter">
+          <input type="text" placeholder="Cari artikel..." id="searchInput" />
+          <button class="chip active" data-category="all">Semua</button>
+          <button class="chip" data-category="Tips Interior">Tips Interior</button>
+          <button class="chip" data-category="Perawatan Kayu">Perawatan Kayu</button>
+          <button class="chip" data-category="Inspirasi Ruang">Inspirasi Ruang</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="produk">
+      <div class="container">
+        <div class="article-grid" id="articleGrid">
+          <article class="article-card" data-category="Tips Interior" data-title="Palet warna netral untuk kayu jati">
+           <div class="article-thumb" style="background-image:url('https://plus.unsplash.com/premium_photo-1664302145025-e60ec24c4e33?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');"></div>
+            <div class="article-body">
+              <div class="article-meta"><span>Tips Interior</span><span>Jan 2024</span></div>
+              <h3>Palet warna netral untuk kayu jati</h3>
+              <p>Memadukan cat krem hangat dan kain linen agar serat kayu tetap menonjol.</p>
+              <button class="btn btn-secondary btn-small" data-modal-open data-content="Gunakan cat dinding krem hangat, hindari abu-abu dingin yang meredupkan serat jati. Tambahkan kain linen, aksen rotan, dan pencahayaan warm white untuk menonjolkan tekstur kayu.">Baca</button>
+            </div>
+          </article>
+
+          <article class="article-card" data-category="Perawatan Kayu" data-title="Rutinitas perawatan harian">
+            <div class="article-thumb" style="background-image:url('https://images.unsplash.com/photo-1758448511421-debb41f3e621?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');"></div>
+            <div class="article-body">
+              <div class="article-meta"><span>Perawatan Kayu</span><span>Feb 2024</span></div>
+              <h3>Rutinitas perawatan harian</h3>
+              <p>Lap microfiber, hindari bahan keras, waxing ringan tiap 6 bulan.</p>
+              <button class="btn btn-secondary btn-small" data-modal-open data-content="Bersihkan debu dengan microfiber, hindari pembersih berbasis alkohol. Untuk noda ringan, pakai sabun lembut dan segera keringkan. Aplikasikan wax water-based tipis setiap 6 bulan untuk menjaga kilap alami.">Baca</button>
+            </div>
+          </article>
+
+          <article class="article-card" data-category="Inspirasi Ruang" data-title="Ruang kerja hangat di rumah">
+            <div class="article-thumb" style="background-image:url('https://images.unsplash.com/photo-1724931498964-a1f392ba9ace?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');"></div>
+            <div class="article-body">
+              <div class="article-meta"><span>Inspirasi Ruang</span><span>Mar 2024</span></div>
+              <h3>Ruang kerja hangat di rumah</h3>
+              <p>Meja kayu, lampu warm, kursi breathable, dan rak terbuka.</p>
+              <button class="btn btn-secondary btn-small" data-modal-open data-content="Pilih meja kayu solid dengan kedalaman 60-70 cm, gunakan kursi breathable, dan lampu meja warm 3000K. Rak terbuka membantu visual lapang, tambahkan tanaman kecil untuk kesegaran.">Baca</button>
+            </div>
+          </article>
+
+          <article class="article-card" data-category="Perawatan Kayu" data-title="Mengatasi goresan halus">
+            <div class="article-thumb" style="background-image:url('https://images.unsplash.com/photo-1763279934323-edb3735f6a6e?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');"></div>
+            <div class="article-body">
+              <div class="article-meta"><span>Perawatan Kayu</span><span>Apr 2024</span></div>
+              <h3>Mengatasi goresan halus</h3>
+              <p>Light sanding dengan amplas halus lalu top coat water-based.</p>
+              <button class="btn btn-secondary btn-small" data-modal-open data-content="Untuk goresan tipis, amplas ringan grit 400-600 searah serat. Lap bersih, lalu aplikasikan top coat water-based tipis, biarkan kering 2-3 jam sebelum digunakan.">Baca</button>
+            </div>
+          </article>
+
+          <article class="article-card" data-category="Tips Interior" data-title="Menata ruang makan sempit">
+            <div class="article-thumb" style="background-image:url('https://images.unsplash.com/photo-1759109220887-6768eda42293?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');"></div>
+            <div class="article-body">
+              <div class="article-meta"><span>Tips Interior</span><span>Mei 2024</span></div>
+              <h3>Menata ruang makan sempit</h3>
+              <p>Meja kaki terbuka, bench di satu sisi, dan karpet sisal.</p>
+              <button class="btn btn-secondary btn-small" data-modal-open data-content="Gunakan meja kaki terbuka agar visual ringan, kombinasikan bench di satu sisi agar efisien. Pilih karpet sisal untuk tekstur natural dan lampu gantung kecil fokus di atas meja.">Baca</button>
+            </div>
+          </article>
+
+          <article class="article-card" data-category="Inspirasi Ruang" data-title="Panel kayu di ruang keluarga">
+            <div class="article-thumb" style="background-image:url('https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=1200&q=80');"></div>
+            <div class="article-body">
+              <div class="article-meta"><span>Inspirasi Ruang</span><span>Jun 2024</span></div>
+              <h3>Panel kayu di ruang keluarga</h3>
+              <p>Panel polos dengan wall washer membuat suasana tenang.</p>
+              <button class="btn btn-secondary btn-small" data-modal-open data-content="Panel kayu polos dengan finishing matte dikombinasikan wall washer menciptakan ambience lembut. Tambahkan sofa linen dan coffee table bundar agar ruangan terasa ramah.">Baca</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="articleModal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <div>
+          <h3 id="modalTitle" style="margin:0;"></h3>
+          <p class="modal-meta" id="modalMeta"></p>
+        </div>
+        <button class="close-modal" aria-label="Tutup" id="closeModal">×</button>
+      </div>
+      <p id="modalBody"></p>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3>Alam Kayu</h3>
+          <p>
+            Menghadirkan furniture dan interior berkualitas tinggi dari kayu lokal Indonesia dengan
+            sentuhan craftsmanship modern. Berpengalaman sejak 2015 melayani ratusan pelanggan di
+            Jabodetabek.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Kontak Kami</h4>
+          <p>
+            Kec. Klp. Gading<br />
+            Jkt Utara, Daerah Khusus Ibukota Jakarta<br />
+            Indonesia
+          </p>
+          <p>
+            <strong>Email:</strong> info@alamkayu.co.id<br />
+            <strong>WhatsApp:</strong> +62 812-3456-7890<br />
+            <strong>Telp:</strong> (021) 8765-4321
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Jam Operasional</h4>
+          <p><strong>Senin - Jumat</strong><br />08.00 - 17.00 WIB</p>
+          <p><strong>Sabtu</strong><br />08.00 - 15.00 WIB</p>
+          <p><strong>Minggu & Hari Libur</strong><br />Tutup</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Ikuti Kami</h4>
+          <div class="social-links">
+            <a href="#" aria-label="Instagram">Instagram @alamkayu</a>
+            <a href="#" aria-label="Facebook">Facebook Alam Kayu</a>
+            <a href="#" aria-label="WhatsApp">WhatsApp Business</a>
+            <a href="#" aria-label="TikTok">TikTok @alamkayu.id</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2024 Alam Kayu. All rights reserved. Made with ƒ?Ï‹÷? in Indonesia</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

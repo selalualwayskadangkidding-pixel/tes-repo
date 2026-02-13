@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kontak - Alam Kayu</title>
+  <link rel="stylesheet" href="styles.css" />
+    <link rel="shortcut icon" href="logo/alamkayulogo.jpg" type="image/x-icon">
+
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Alam Kayu</a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Beranda</a></li>
+        <li><a href="tentang.html" class="nav-link">Tentang</a></li>
+        <li><a href="layanan.html" class="nav-link">Produk & Layanan</a></li>
+        <li><a href="artikel.html" class="nav-link">Artikel</a></li>
+        <li><a href="kontak.html" class="nav-link active">Kontak</a></li>
+        <li>
+          <button id="darkModeToggle" class="dark-mode-btn" aria-label="Toggle dark mode">
+            Dark Mode
+          </button>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="page-content">
+    <section class="keunggulan">
+      <div class="container service-hero">
+        <div class="service-meta">Kontak</div>
+        <h1 class="hero-title" style="font-size:2.3rem; margin:0;">Hubungi Alam Kayu</h1>
+        <p class="hero-subtitle" style="margin:0;">Konsultasi gratis untuk kebutuhan furniture & interior kayu Anda.</p>
+        <div class="hero-buttons" style="justify-content:flex-start;">
+          <a href="tel:+6281234567890" class="btn btn-primary">Telepon / WhatsApp</a>
+          <a href="mailto:info@alamkayu.co.id" class="btn btn-secondary">Email</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="produk">
+      <div class="container service-grid">
+        <div class="service-card">
+          <div class="service-image" style="background: linear-gradient(135deg, #6b4f3a, #a67c52);">
+            <h4>Form Kontak</h4>
+          </div>
+          <div class="service-body">
+            <form id="contactForm" class="contact-form">
+              <div>
+                <label for="nama">Nama</label>
+                <input type="text" id="nama" name="nama" placeholder="Nama lengkap" required />
+              </div>
+              <div>
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="email@contoh.com" required />
+              </div>
+              <div>
+                <label for="telepon">No. HP / WA</label>
+                <input type="text" id="telepon" name="telepon" placeholder="+62" required />
+              </div>
+              <div>
+                <label for="pesan">Pesan</label>
+                <textarea id="pesan" name="pesan" placeholder="Ceritakan kebutuhan Anda"></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">Kirim</button>
+            </form>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-image" style="background: linear-gradient(135deg, #6b4f3a, #a67c52);">
+            <h4>Informasi Kontak</h4>
+          </div>
+          <div class="service-body contact-hero">
+            <p><strong>Alamat</strong><br>Kec. Klp. Gading, Jkt Utara, Daerah Khusus Ibukota Jakarta, Indonesia</p>
+            <p><strong>WhatsApp</strong><br>0812-3456-7890</p>
+            <p><strong>Email</strong><br>info@alamkayu.co.id</p>
+            <p><strong>Jam Operasional</strong><br>Senin - Sabtu, 09.00 - 18.00</p>
+            <div class="map-embed">
+              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d63467.14457485297!2d106.8586390758887!3d-6.171371666800922!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e698accfadec391%3A0xbc2655a3f7685e58!2sPegangsaan%20Dua%2C%20Kec.%20Klp.%20Gading%2C%20Jkt%20Utara%2C%20Daerah%20Khusus%20Ibukota%20Jakarta%2C%20Indonesia!5e0!3m2!1sid!2ssg!4v1765953781248!5m2!1sid!2ssg" width="100%" height="320" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3>Alam Kayu</h3>
+          <p>
+            Menghadirkan furniture dan interior berkualitas tinggi dari kayu lokal Indonesia dengan
+            sentuhan craftsmanship modern. Berpengalaman sejak 2015 melayani ratusan pelanggan di
+            Jabodetabek.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Kontak Kami</h4>
+          <p>
+            Kec. Klp. Gading<br />
+            Jkt Utara, Daerah Khusus Ibukota Jakarta<br />
+            Indonesia
+          </p>
+          <p>
+            <strong>Email:</strong> info@alamkayu.co.id<br />
+            <strong>WhatsApp:</strong> +62 812-3456-7890<br />
+            <strong>Telp:</strong> (021) 8765-4321
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Jam Operasional</h4>
+          <p><strong>Senin - Jumat</strong><br />08.00 - 17.00 WIB</p>
+          <p><strong>Sabtu</strong><br />08.00 - 15.00 WIB</p>
+          <p><strong>Minggu & Hari Libur</strong><br />Tutup</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Ikuti Kami</h4>
+          <div class="social-links">
+            <a href="#" aria-label="Instagram">Instagram @alamkayu</a>
+            <a href="#" aria-label="Facebook">Facebook Alam Kayu</a>
+            <a href="#" aria-label="WhatsApp">WhatsApp Business</a>
+            <a href="#" aria-label="TikTok">TikTok @alamkayu.id</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2024 Alam Kayu. All rights reserved. Made with ƒ?Ï‹÷? in Indonesia</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
